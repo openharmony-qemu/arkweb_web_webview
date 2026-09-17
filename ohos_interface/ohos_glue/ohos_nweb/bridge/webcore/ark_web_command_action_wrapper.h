@@ -39,6 +39,8 @@ public:
 
     int32_t GetOffset() override;
 
+    void OnCommandResult(const std::string& result) override;
+
 private:
     ArkWebRefPtr<ArkWebCommandAction> action_;
 };

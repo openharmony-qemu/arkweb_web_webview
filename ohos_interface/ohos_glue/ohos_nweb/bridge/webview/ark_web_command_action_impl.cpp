@@ -47,4 +47,9 @@ int32_t ArkWebCommandActionImpl::GetOffset()
 {
     return action_->GetOffset();
 }
-}  // namespace OHOS::ArkWeb
+
+void ArkWebCommandActionImpl::OnCommandResult(const ArkWebString& result)
+{
+    action_->OnCommandResult(ArkWebStringStructToClass(result));
+}
+}  // namespace OHOS::ArkWeb
