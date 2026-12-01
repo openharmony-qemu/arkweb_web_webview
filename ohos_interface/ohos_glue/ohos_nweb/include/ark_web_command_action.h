@@ -67,6 +67,13 @@ public:
      */
     /*--ark web()--*/
     virtual int32_t GetOffset() = 0;
+
+    /**
+     * @brief Notifies the completion of the command with its result.
+     * @param result The result of the command execution.
+     */
+    /*--ark web()--*/
+    virtual void OnCommandResult(const ArkWebString& result) = 0;
 };
 
 }  // namespace OHOS::ArkWeb

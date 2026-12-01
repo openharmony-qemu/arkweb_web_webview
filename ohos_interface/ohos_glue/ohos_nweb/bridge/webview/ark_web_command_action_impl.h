@@ -39,6 +39,8 @@ public:
 
     int32_t GetOffset() override;
 
+    void OnCommandResult(const ArkWebString& result) override;
+
 private:
     std::shared_ptr<OHOS::NWeb::NWebCommandAction> action_;
 };

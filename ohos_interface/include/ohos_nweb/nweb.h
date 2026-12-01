@@ -271,6 +271,12 @@ public:
      * @return The offset value (typically in vp).
      */
     virtual int32_t GetOffset() = 0;
+
+    /**
+     * @brief Notifies the completion of the command with its result.
+     * @param result The result of the command execution.
+     */
+    virtual void OnCommandResult(const std::string& result) {};
 };
 
 class NWebStylusTouchPointInfo : public NWebTouchPointInfo {

@@ -56,4 +56,11 @@ int32_t ArkWebCommandActionWrapper::GetOffset()
 {
     return action_->GetOffset();
 }
+
+void ArkWebCommandActionWrapper::OnCommandResult(const std::string& result)
+{
+    ArkWebString arkResult = ArkWebStringClassToStruct(result);
+    action_->OnCommandResult(arkResult);
+    ArkWebStringStructRelease(arkResult);
+}
 }  // namespace OHOS::ArkWeb
